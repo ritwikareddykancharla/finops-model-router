@@ -1,0 +1,2850 @@
+{
+  "dataset_name": "Enterprise Multi-Step Agent Workflow Feasibility Suite v1.0",
+  "version": "1.0.0",
+  "task_count": 50,
+  "total_steps": 184,
+  "tasks": [
+    {
+      "task_id": "ENT-001",
+      "domain": "Financial Services",
+      "title": "KYC Onboarding Document Verification",
+      "monthly_volume": 26500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-001-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Financial Services] Extract structured key-value fields (corporate charter, beneficial ownership table, tax TIN, passport expiry) from the incoming enterprise dossier for 'KYC Onboarding Document Verification'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "corporate charter",
+            "beneficial ownership table",
+            "tax TIN",
+            "passport expiry"
+          ]
+        },
+        {
+          "step_id": "ENT-001-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Financial Services] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'KYC Onboarding Document Verification' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-001-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Financial Services] Perform step-by-step cross-referenced evaluation for 'KYC Onboarding Document Verification'. Address OFAC sanctions exception and cross-border AML beneficial ownership control policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-001-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Financial Services] Format the finalized decision record, extracted fields, and audit trace for 'KYC Onboarding Document Verification' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-002",
+      "domain": "Financial Services",
+      "title": "Commercial Loan Covenant Monitoring",
+      "monthly_volume": 28000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-002-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Financial Services] Extract structured key-value fields (quarterly EBITDA, debt-to-equity ratio, interest coverage, borrower covenant dates) from the incoming enterprise dossier for 'Commercial Loan Covenant Monitoring'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "quarterly EBITDA",
+            "debt-to-equity ratio",
+            "interest coverage",
+            "borrower covenant dates"
+          ]
+        },
+        {
+          "step_id": "ENT-002-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Financial Services] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Commercial Loan Covenant Monitoring' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-002-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Financial Services] Perform step-by-step cross-referenced evaluation for 'Commercial Loan Covenant Monitoring'. Address multi-step covenant breach waterfall impact and waiver risk mitigation trade-off. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-002-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Financial Services] Format the finalized decision record, extracted fields, and audit trace for 'Commercial Loan Covenant Monitoring' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-003",
+      "domain": "Financial Services",
+      "title": "Wire Transfer Anomaly Investigation",
+      "monthly_volume": 29500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-003-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Financial Services] Extract structured key-value fields (SWIFT MT103 fields, originator BIC, beneficiary IBAN, transfer amount, value date) from the incoming enterprise dossier for 'Wire Transfer Anomaly Investigation'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "SWIFT MT103 fields",
+            "originator BIC",
+            "beneficiary IBAN",
+            "transfer amount"
+          ]
+        },
+        {
+          "step_id": "ENT-003-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Financial Services] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Wire Transfer Anomaly Investigation' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-003-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Financial Services] Perform step-by-step cross-referenced evaluation for 'Wire Transfer Anomaly Investigation'. Address multi-step fraud correlation across velocity rules and SAR escalation policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-004",
+      "domain": "Financial Services",
+      "title": "Wealth Advisory Suitability Review",
+      "monthly_volume": 31000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-004-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Financial Services] Extract structured key-value fields (client risk profile, portfolio allocation, fee schedule, investment horizon) from the incoming enterprise dossier for 'Wealth Advisory Suitability Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "client risk profile",
+            "portfolio allocation",
+            "fee schedule",
+            "investment horizon"
+          ]
+        },
+        {
+          "step_id": "ENT-004-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Financial Services] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Wealth Advisory Suitability Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-004-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Financial Services] Perform step-by-step cross-referenced evaluation for 'Wealth Advisory Suitability Review'. Address fiduciary suitability policy synthesis under SEC Reg BI and conflict disclosures. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-004-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Financial Services] Format the finalized decision record, extracted fields, and audit trace for 'Wealth Advisory Suitability Review' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-005",
+      "domain": "Financial Services",
+      "title": "Treasury Liquidity Forecasting",
+      "monthly_volume": 32500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-005-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Financial Services] Extract structured key-value fields (regional cash balances, FX forwards, maturing commercial paper, counterparty limits) from the incoming enterprise dossier for 'Treasury Liquidity Forecasting'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "regional cash balances",
+            "FX forwards",
+            "maturing commercial paper",
+            "counterparty limits"
+          ]
+        },
+        {
+          "step_id": "ENT-005-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Financial Services] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Treasury Liquidity Forecasting' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-005-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Financial Services] Perform step-by-step cross-referenced evaluation for 'Treasury Liquidity Forecasting'. Address multi-step stress-test reconciliation across intraday liquidity buffers and Basel III LCR. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-005-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Financial Services] Format the finalized decision record, extracted fields, and audit trace for 'Treasury Liquidity Forecasting' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-006",
+      "domain": "Healthcare & Life Sciences",
+      "title": "Prior Authorization Clinical Packet Intake",
+      "monthly_volume": 34000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-006-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Healthcare & Life Sciences] Extract structured key-value fields (CPT codes, ICD-10 diagnosis, provider NPI, clinical notes date, member ID) from the incoming enterprise dossier for 'Prior Authorization Clinical Packet Intake'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "CPT codes",
+            "ICD-10 diagnosis",
+            "provider NPI",
+            "clinical notes date"
+          ]
+        },
+        {
+          "step_id": "ENT-006-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Healthcare & Life Sciences] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Prior Authorization Clinical Packet Intake' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-006-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Healthcare & Life Sciences] Perform step-by-step cross-referenced evaluation for 'Prior Authorization Clinical Packet Intake'. Address HIPAA medical necessity policy synthesis against payer clinical guidelines. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-007",
+      "domain": "Healthcare & Life Sciences",
+      "title": "Pharmacovigilance Adverse Event Triage",
+      "monthly_volume": 35500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-007-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Healthcare & Life Sciences] Extract structured key-value fields (drug lot number, patient age band, onset timestamp, reporter contact, symptoms) from the incoming enterprise dossier for 'Pharmacovigilance Adverse Event Triage'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "drug lot number",
+            "patient age band",
+            "onset timestamp",
+            "reporter contact"
+          ]
+        },
+        {
+          "step_id": "ENT-007-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Healthcare & Life Sciences] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Pharmacovigilance Adverse Event Triage' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-007-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Healthcare & Life Sciences] Perform step-by-step cross-referenced evaluation for 'Pharmacovigilance Adverse Event Triage'. Address multi-step causality assessment and FDA MedWatch 15-day regulatory escalation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-007-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Healthcare & Life Sciences] Format the finalized decision record, extracted fields, and audit trace for 'Pharmacovigilance Adverse Event Triage' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-008",
+      "domain": "Healthcare & Life Sciences",
+      "title": "Hospital Revenue Cycle Denial Recovery",
+      "monthly_volume": 37000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-008-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Healthcare & Life Sciences] Extract structured key-value fields (EOB denial code, billed charges, modifier codes, admission timestamp) from the incoming enterprise dossier for 'Hospital Revenue Cycle Denial Recovery'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "EOB denial code",
+            "billed charges",
+            "modifier codes",
+            "admission timestamp"
+          ]
+        },
+        {
+          "step_id": "ENT-008-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Healthcare & Life Sciences] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Hospital Revenue Cycle Denial Recovery' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-008-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Healthcare & Life Sciences] Perform step-by-step cross-referenced evaluation for 'Hospital Revenue Cycle Denial Recovery'. Address multi-step root cause reconciliation and clinical appeal letter policy synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-008-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Healthcare & Life Sciences] Format the finalized decision record, extracted fields, and audit trace for 'Hospital Revenue Cycle Denial Recovery' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-009",
+      "domain": "Healthcare & Life Sciences",
+      "title": "Clinical Trial Protocol Deviation Review",
+      "monthly_volume": 38500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-009-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Healthcare & Life Sciences] Extract structured key-value fields (site ID, subject cohort, dosing timestamp, lab variance metrics) from the incoming enterprise dossier for 'Clinical Trial Protocol Deviation Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "site ID",
+            "subject cohort",
+            "dosing timestamp",
+            "lab variance metrics"
+          ]
+        },
+        {
+          "step_id": "ENT-009-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Healthcare & Life Sciences] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Clinical Trial Protocol Deviation Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-009-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Healthcare & Life Sciences] Perform step-by-step cross-referenced evaluation for 'Clinical Trial Protocol Deviation Review'. Address GCP regulatory compliance synthesis and IRB reporting remediation plan. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-010",
+      "domain": "Healthcare & Life Sciences",
+      "title": "Medical Device Post-Market Surveillance",
+      "monthly_volume": 40000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-010-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Healthcare & Life Sciences] Extract structured key-value fields (UDI serial, firmware build, malfunction category, facility region) from the incoming enterprise dossier for 'Medical Device Post-Market Surveillance'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "UDI serial",
+            "firmware build",
+            "malfunction category",
+            "facility region"
+          ]
+        },
+        {
+          "step_id": "ENT-010-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Healthcare & Life Sciences] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Medical Device Post-Market Surveillance' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-010-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Healthcare & Life Sciences] Perform step-by-step cross-referenced evaluation for 'Medical Device Post-Market Surveillance'. Address multi-step failure mode dependency analysis and recall governance policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-010-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Healthcare & Life Sciences] Format the finalized decision record, extracted fields, and audit trace for 'Medical Device Post-Market Surveillance' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-011",
+      "domain": "Insurance & Actuarial",
+      "title": "Commercial Property FNOL Claim Intake",
+      "monthly_volume": 41500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-011-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Insurance & Actuarial] Extract structured key-value fields (policy number, loss location, peril type, estimated damages, adjuster region) from the incoming enterprise dossier for 'Commercial Property FNOL Claim Intake'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "policy number",
+            "loss location",
+            "peril type",
+            "estimated damages"
+          ]
+        },
+        {
+          "step_id": "ENT-011-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Insurance & Actuarial] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Commercial Property FNOL Claim Intake' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-011-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Insurance & Actuarial] Perform step-by-step cross-referenced evaluation for 'Commercial Property FNOL Claim Intake'. Address coverage exclusion policy synthesis and subrogation recovery trade-off analysis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-011-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Insurance & Actuarial] Format the finalized decision record, extracted fields, and audit trace for 'Commercial Property FNOL Claim Intake' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-012",
+      "domain": "Insurance & Actuarial",
+      "title": "Workers Compensation Reserve Re-Evaluation",
+      "monthly_volume": 43000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-012-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Insurance & Actuarial] Extract structured key-value fields (claimant wage history, medical billings, injury classification, return-to-work dates) from the incoming enterprise dossier for 'Workers Compensation Reserve Re-Evaluation'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "claimant wage history",
+            "medical billings",
+            "injury classification",
+            "return-to-work dates"
+          ]
+        },
+        {
+          "step_id": "ENT-012-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Insurance & Actuarial] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Workers Compensation Reserve Re-Evaluation' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-012-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Insurance & Actuarial] Perform step-by-step cross-referenced evaluation for 'Workers Compensation Reserve Re-Evaluation'. Address multi-step actuarial reserve sensitivity analysis and state statutory compliance. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-013",
+      "domain": "Insurance & Actuarial",
+      "title": "Cyber Insurance Underwriting Assessment",
+      "monthly_volume": 44500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-013-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Insurance & Actuarial] Extract structured key-value fields (MFA coverage, EDR vendor, SOC2 audit date, backup RPO, annual revenue) from the incoming enterprise dossier for 'Cyber Insurance Underwriting Assessment'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "MFA coverage",
+            "EDR vendor",
+            "SOC2 audit date",
+            "backup RPO"
+          ]
+        },
+        {
+          "step_id": "ENT-013-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Insurance & Actuarial] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Cyber Insurance Underwriting Assessment' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-013-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Insurance & Actuarial] Perform step-by-step cross-referenced evaluation for 'Cyber Insurance Underwriting Assessment'. Address multi-step ransomware exposure reasoning and policy endorsement conditions. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-013-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Insurance & Actuarial] Format the finalized decision record, extracted fields, and audit trace for 'Cyber Insurance Underwriting Assessment' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-014",
+      "domain": "Insurance & Actuarial",
+      "title": "Auto Fleet Claims Fraud Detection",
+      "monthly_volume": 46000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-014-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Insurance & Actuarial] Extract structured key-value fields (VIN, telematics speed trace, repair shop ID, witness statements) from the incoming enterprise dossier for 'Auto Fleet Claims Fraud Detection'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "VIN",
+            "telematics speed trace",
+            "repair shop ID",
+            "witness statements"
+          ]
+        },
+        {
+          "step_id": "ENT-014-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Insurance & Actuarial] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Auto Fleet Claims Fraud Detection' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-014-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Insurance & Actuarial] Perform step-by-step cross-referenced evaluation for 'Auto Fleet Claims Fraud Detection'. Address multi-step anomaly investigation across staged-collision indicators and SIU referral. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-014-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Insurance & Actuarial] Format the finalized decision record, extracted fields, and audit trace for 'Auto Fleet Claims Fraud Detection' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-015",
+      "domain": "Insurance & Actuarial",
+      "title": "Reinsurance Treaty Cession Reconciliation",
+      "monthly_volume": 47500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-015-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Insurance & Actuarial] Extract structured key-value fields (treaty layer, attachment point, ceded premium, loss bordereaux) from the incoming enterprise dossier for 'Reinsurance Treaty Cession Reconciliation'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "treaty layer",
+            "attachment point",
+            "ceded premium",
+            "loss bordereaux"
+          ]
+        },
+        {
+          "step_id": "ENT-015-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Insurance & Actuarial] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Reinsurance Treaty Cession Reconciliation' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-015-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Insurance & Actuarial] Perform step-by-step cross-referenced evaluation for 'Reinsurance Treaty Cession Reconciliation'. Address multi-step proportional vs excess-of-loss allocation reconciliation and audit memo. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-016",
+      "domain": "Enterprise Procurement & AP",
+      "title": "Three-Way Invoice & PO Matching",
+      "monthly_volume": 49000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-016-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Procurement & AP] Extract structured key-value fields (PO number, invoice line items, receiving slip quantities, unit price, VAT rate) from the incoming enterprise dossier for 'Three-Way Invoice & PO Matching'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "PO number",
+            "invoice line items",
+            "receiving slip quantities",
+            "unit price"
+          ]
+        },
+        {
+          "step_id": "ENT-016-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Procurement & AP] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Three-Way Invoice & PO Matching' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-016-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Procurement & AP] Perform step-by-step cross-referenced evaluation for 'Three-Way Invoice & PO Matching'. Address multi-step price variance root cause reconciliation and AP hold release policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-016-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Procurement & AP] Format the finalized decision record, extracted fields, and audit trace for 'Three-Way Invoice & PO Matching' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-017",
+      "domain": "Enterprise Procurement & AP",
+      "title": "SaaS Vendor Renewal Negotiation Prep",
+      "monthly_volume": 50500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-017-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Procurement & AP] Extract structured key-value fields (seat utilization, contract renewal date, uplift cap, SLA credits) from the incoming enterprise dossier for 'SaaS Vendor Renewal Negotiation Prep'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "seat utilization",
+            "contract renewal date",
+            "uplift cap",
+            "SLA credits"
+          ]
+        },
+        {
+          "step_id": "ENT-017-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Procurement & AP] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'SaaS Vendor Renewal Negotiation Prep' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-017-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Procurement & AP] Perform step-by-step cross-referenced evaluation for 'SaaS Vendor Renewal Negotiation Prep'. Address multi-step TCO trade-off comparison and procurement fallback negotiation strategy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-017-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Procurement & AP] Format the finalized decision record, extracted fields, and audit trace for 'SaaS Vendor Renewal Negotiation Prep' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-018",
+      "domain": "Enterprise Procurement & AP",
+      "title": "Third-Party Supplier Risk Screening",
+      "monthly_volume": 52000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-018-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Procurement & AP] Extract structured key-value fields (DUNS number, ISO 27001 status, financial credit tier, sub-processor list) from the incoming enterprise dossier for 'Third-Party Supplier Risk Screening'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "DUNS number",
+            "ISO 27001 status",
+            "financial credit tier",
+            "sub-processor list"
+          ]
+        },
+        {
+          "step_id": "ENT-018-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Procurement & AP] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Third-Party Supplier Risk Screening' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-018-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Procurement & AP] Perform step-by-step cross-referenced evaluation for 'Third-Party Supplier Risk Screening'. Address third-party risk governance policy synthesis and contractual DPA remediation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-019",
+      "domain": "Enterprise Procurement & AP",
+      "title": "Capital Expenditure Approval Routing",
+      "monthly_volume": 53500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-019-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Procurement & AP] Extract structured key-value fields (cost center, depreciation class, CapEx quote, ROI payback months) from the incoming enterprise dossier for 'Capital Expenditure Approval Routing'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "cost center",
+            "depreciation class",
+            "CapEx quote",
+            "ROI payback months"
+          ]
+        },
+        {
+          "step_id": "ENT-019-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Procurement & AP] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Capital Expenditure Approval Routing' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-019-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Procurement & AP] Perform step-by-step cross-referenced evaluation for 'Capital Expenditure Approval Routing'. Address multi-step financial sensitivity analysis and delegation-of-authority policy check. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-019-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Procurement & AP] Format the finalized decision record, extracted fields, and audit trace for 'Capital Expenditure Approval Routing' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-020",
+      "domain": "Enterprise Procurement & AP",
+      "title": "Global Freight Invoice Audit",
+      "monthly_volume": 55000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-020-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Procurement & AP] Extract structured key-value fields (bill of lading, HS tariff codes, demurrage fees, carrier SCAC) from the incoming enterprise dossier for 'Global Freight Invoice Audit'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "bill of lading",
+            "HS tariff codes",
+            "demurrage fees",
+            "carrier SCAC"
+          ]
+        },
+        {
+          "step_id": "ENT-020-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Procurement & AP] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Global Freight Invoice Audit' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-020-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Procurement & AP] Perform step-by-step cross-referenced evaluation for 'Global Freight Invoice Audit'. Address multi-step tariff classification dispute analysis and customs compliance recovery. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-020-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Procurement & AP] Format the finalized decision record, extracted fields, and audit trace for 'Global Freight Invoice Audit' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-021",
+      "domain": "Legal & Regulatory Compliance",
+      "title": "Master Services Agreement Redline Review",
+      "monthly_volume": 56500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-021-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Legal & Regulatory Compliance] Extract structured key-value fields (indemnity cap, governing law, termination notice, IP ownership clauses) from the incoming enterprise dossier for 'Master Services Agreement Redline Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "indemnity cap",
+            "governing law",
+            "termination notice",
+            "IP ownership clauses"
+          ]
+        },
+        {
+          "step_id": "ENT-021-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Legal & Regulatory Compliance] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Master Services Agreement Redline Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-021-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Legal & Regulatory Compliance] Perform step-by-step cross-referenced evaluation for 'Master Services Agreement Redline Review'. Address contract clause conflict policy synthesis and legal exception approval memo. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-022",
+      "domain": "Legal & Regulatory Compliance",
+      "title": "GDPR Data Subject Access Request Fulfillment",
+      "monthly_volume": 58000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-022-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Legal & Regulatory Compliance] Extract structured key-value fields (data subject ID, residency country, application systems, retention window) from the incoming enterprise dossier for 'GDPR Data Subject Access Request Fulfillment'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "data subject ID",
+            "residency country",
+            "application systems",
+            "retention window"
+          ]
+        },
+        {
+          "step_id": "ENT-022-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Legal & Regulatory Compliance] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'GDPR Data Subject Access Request Fulfillment' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-022-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Legal & Regulatory Compliance] Perform step-by-step cross-referenced evaluation for 'GDPR Data Subject Access Request Fulfillment'. Address multi-jurisdiction GDPR Article 15/17 exemption policy synthesis and audit trail. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-022-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Legal & Regulatory Compliance] Format the finalized decision record, extracted fields, and audit trace for 'GDPR Data Subject Access Request Fulfillment' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-023",
+      "domain": "Legal & Regulatory Compliance",
+      "title": "SOX IT General Controls Evidence Audit",
+      "monthly_volume": 59500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-023-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Legal & Regulatory Compliance] Extract structured key-value fields (change ticket IDs, approver separation, production deploy timestamps, access logs) from the incoming enterprise dossier for 'SOX IT General Controls Evidence Audit'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "change ticket IDs",
+            "approver separation",
+            "production deploy timestamps",
+            "access logs"
+          ]
+        },
+        {
+          "step_id": "ENT-023-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Legal & Regulatory Compliance] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'SOX IT General Controls Evidence Audit' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-023-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Legal & Regulatory Compliance] Perform step-by-step cross-referenced evaluation for 'SOX IT General Controls Evidence Audit'. Address SOX 404 control deficiency assessment and remediation plan synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-023-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Legal & Regulatory Compliance] Format the finalized decision record, extracted fields, and audit trace for 'SOX IT General Controls Evidence Audit' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-024",
+      "domain": "Legal & Regulatory Compliance",
+      "title": "AI Governance Model Risk Intake",
+      "monthly_volume": 61000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-024-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Legal & Regulatory Compliance] Extract structured key-value fields (model provider, training data lineage, PII fields, latency SLA, business owner) from the incoming enterprise dossier for 'AI Governance Model Risk Intake'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "model provider",
+            "training data lineage",
+            "PII fields",
+            "latency SLA"
+          ]
+        },
+        {
+          "step_id": "ENT-024-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Legal & Regulatory Compliance] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'AI Governance Model Risk Intake' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-024-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Legal & Regulatory Compliance] Perform step-by-step cross-referenced evaluation for 'AI Governance Model Risk Intake'. Address EU AI Act & NIST AI RMF regulatory classification and guardrail policy synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-025",
+      "domain": "Legal & Regulatory Compliance",
+      "title": "Antitrust M&A Clean-Room Document Triage",
+      "monthly_volume": 62500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-025-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Legal & Regulatory Compliance] Extract structured key-value fields (counterparty names, market share tables, pricing memos, custodian metadata) from the incoming enterprise dossier for 'Antitrust M&A Clean-Room Document Triage'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "counterparty names",
+            "market share tables",
+            "pricing memos",
+            "custodian metadata"
+          ]
+        },
+        {
+          "step_id": "ENT-025-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Legal & Regulatory Compliance] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Antitrust M&A Clean-Room Document Triage' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-025-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Legal & Regulatory Compliance] Perform step-by-step cross-referenced evaluation for 'Antitrust M&A Clean-Room Document Triage'. Address multi-step privilege & competitive sensitivity review with counsel escalation policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-025-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Legal & Regulatory Compliance] Format the finalized decision record, extracted fields, and audit trace for 'Antitrust M&A Clean-Room Document Triage' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-026",
+      "domain": "Cybersecurity & SOC Operations",
+      "title": "Cloud IAM Privilege Escalation Alert",
+      "monthly_volume": 64000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-026-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Cybersecurity & SOC Operations] Extract structured key-value fields (AWS ARN, CloudTrail event ID, source IP, assumed role session, region) from the incoming enterprise dossier for 'Cloud IAM Privilege Escalation Alert'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "AWS ARN",
+            "CloudTrail event ID",
+            "source IP",
+            "assumed role session"
+          ]
+        },
+        {
+          "step_id": "ENT-026-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Cybersecurity & SOC Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Cloud IAM Privilege Escalation Alert' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-026-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Cybersecurity & SOC Operations] Perform step-by-step cross-referenced evaluation for 'Cloud IAM Privilege Escalation Alert'. Address multi-step lateral movement root cause reasoning and least-privilege remediation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-026-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Cybersecurity & SOC Operations] Format the finalized decision record, extracted fields, and audit trace for 'Cloud IAM Privilege Escalation Alert' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-027",
+      "domain": "Cybersecurity & SOC Operations",
+      "title": "Phishing Campaign Incident Triage",
+      "monthly_volume": 65500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-027-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Cybersecurity & SOC Operations] Extract structured key-value fields (sender SPF/DKIM headers, malicious URLs, impacted mailboxes, attachment hashes) from the incoming enterprise dossier for 'Phishing Campaign Incident Triage'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "sender SPF/DKIM headers",
+            "malicious URLs",
+            "impacted mailboxes",
+            "attachment hashes"
+          ]
+        },
+        {
+          "step_id": "ENT-027-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Cybersecurity & SOC Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Phishing Campaign Incident Triage' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-027-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Cybersecurity & SOC Operations] Perform step-by-step cross-referenced evaluation for 'Phishing Campaign Incident Triage'. Address multi-step blast-radius correlation and containment playbook synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-028",
+      "domain": "Cybersecurity & SOC Operations",
+      "title": "Zero-Day CVE Patch Prioritization",
+      "monthly_volume": 67000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-028-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Cybersecurity & SOC Operations] Extract structured key-value fields (CVE ID, CVSS vector, container image digests, internet-facing ingress rules) from the incoming enterprise dossier for 'Zero-Day CVE Patch Prioritization'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "CVE ID",
+            "CVSS vector",
+            "container image digests",
+            "internet-facing ingress rules"
+          ]
+        },
+        {
+          "step_id": "ENT-028-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Cybersecurity & SOC Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Zero-Day CVE Patch Prioritization' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-028-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Cybersecurity & SOC Operations] Perform step-by-step cross-referenced evaluation for 'Zero-Day CVE Patch Prioritization'. Address multi-step exploitability trade-off analysis and emergency change-board justification. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-028-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Cybersecurity & SOC Operations] Format the finalized decision record, extracted fields, and audit trace for 'Zero-Day CVE Patch Prioritization' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-029",
+      "domain": "Cybersecurity & SOC Operations",
+      "title": "DLP Exfiltration Policy Violation Review",
+      "monthly_volume": 68500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-029-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Cybersecurity & SOC Operations] Extract structured key-value fields (endpoint hostname, classified file tags, destination SaaS domain, byte volume) from the incoming enterprise dossier for 'DLP Exfiltration Policy Violation Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "endpoint hostname",
+            "classified file tags",
+            "destination SaaS domain",
+            "byte volume"
+          ]
+        },
+        {
+          "step_id": "ENT-029-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Cybersecurity & SOC Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'DLP Exfiltration Policy Violation Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-029-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Cybersecurity & SOC Operations] Perform step-by-step cross-referenced evaluation for 'DLP Exfiltration Policy Violation Review'. Address insider-threat governance policy synthesis and HR/Legal escalation recommendation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-029-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Cybersecurity & SOC Operations] Format the finalized decision record, extracted fields, and audit trace for 'DLP Exfiltration Policy Violation Review' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-030",
+      "domain": "Cybersecurity & SOC Operations",
+      "title": "PCI-DSS Network Segmentation Verification",
+      "monthly_volume": 70000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-030-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Cybersecurity & SOC Operations] Extract structured key-value fields (CIDR ranges, firewall rule IDs, cardholder data environment tags, scan timestamps) from the incoming enterprise dossier for 'PCI-DSS Network Segmentation Verification'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "CIDR ranges",
+            "firewall rule IDs",
+            "cardholder data environment tags",
+            "scan timestamps"
+          ]
+        },
+        {
+          "step_id": "ENT-030-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Cybersecurity & SOC Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'PCI-DSS Network Segmentation Verification' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-030-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Cybersecurity & SOC Operations] Perform step-by-step cross-referenced evaluation for 'PCI-DSS Network Segmentation Verification'. Address PCI-DSS v4.0 compliance gap synthesis and compensating control justification. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-031",
+      "domain": "Supply Chain & Manufacturing",
+      "title": "Tier-2 Semiconductor Shortage Reallocation",
+      "monthly_volume": 71500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-031-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Supply Chain & Manufacturing] Extract structured key-value fields (SKU BOM, fab lead times, safety stock levels, customer SLA penalty clauses) from the incoming enterprise dossier for 'Tier-2 Semiconductor Shortage Reallocation'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "SKU BOM",
+            "fab lead times",
+            "safety stock levels",
+            "customer SLA penalty clauses"
+          ]
+        },
+        {
+          "step_id": "ENT-031-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Supply Chain & Manufacturing] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Tier-2 Semiconductor Shortage Reallocation' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-031-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Supply Chain & Manufacturing] Perform step-by-step cross-referenced evaluation for 'Tier-2 Semiconductor Shortage Reallocation'. Address multi-step allocation optimization trade-off across priority OEM accounts. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-031-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Supply Chain & Manufacturing] Format the finalized decision record, extracted fields, and audit trace for 'Tier-2 Semiconductor Shortage Reallocation' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-032",
+      "domain": "Supply Chain & Manufacturing",
+      "title": "Cold-Chain Excursion Quality Disposition",
+      "monthly_volume": 73000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-032-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Supply Chain & Manufacturing] Extract structured key-value fields (IoT sensor logs, temperature breach duration, batch ID, warehouse node) from the incoming enterprise dossier for 'Cold-Chain Excursion Quality Disposition'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "IoT sensor logs",
+            "temperature breach duration",
+            "batch ID",
+            "warehouse node"
+          ]
+        },
+        {
+          "step_id": "ENT-032-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Supply Chain & Manufacturing] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Cold-Chain Excursion Quality Disposition' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-032-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Supply Chain & Manufacturing] Perform step-by-step cross-referenced evaluation for 'Cold-Chain Excursion Quality Disposition'. Address quality assurance policy synthesis and stability-study disposition decision. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-032-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Supply Chain & Manufacturing] Format the finalized decision record, extracted fields, and audit trace for 'Cold-Chain Excursion Quality Disposition' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-033",
+      "domain": "Supply Chain & Manufacturing",
+      "title": "Port Disruption Alternate Routing Plan",
+      "monthly_volume": 74500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-033-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Supply Chain & Manufacturing] Extract structured key-value fields (container IDs, vessel ETA, rail capacity quotes, customs port codes) from the incoming enterprise dossier for 'Port Disruption Alternate Routing Plan'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "container IDs",
+            "vessel ETA",
+            "rail capacity quotes",
+            "customs port codes"
+          ]
+        },
+        {
+          "step_id": "ENT-033-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Supply Chain & Manufacturing] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Port Disruption Alternate Routing Plan' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-033-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Supply Chain & Manufacturing] Perform step-by-step cross-referenced evaluation for 'Port Disruption Alternate Routing Plan'. Address multi-step landed-cost vs SLA delay sensitivity analysis for logistics rerouting. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-034",
+      "domain": "Supply Chain & Manufacturing",
+      "title": "Plant Predictive Maintenance Work Order",
+      "monthly_volume": 76000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-034-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Supply Chain & Manufacturing] Extract structured key-value fields (PLC vibration telemetry, asset serial, maintenance history, spare part inventory) from the incoming enterprise dossier for 'Plant Predictive Maintenance Work Order'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "PLC vibration telemetry",
+            "asset serial",
+            "maintenance history",
+            "spare part inventory"
+          ]
+        },
+        {
+          "step_id": "ENT-034-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Supply Chain & Manufacturing] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Plant Predictive Maintenance Work Order' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-034-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Supply Chain & Manufacturing] Perform step-by-step cross-referenced evaluation for 'Plant Predictive Maintenance Work Order'. Address multi-step failure root cause diagnosis and scheduled downtime trade-off plan. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-034-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Supply Chain & Manufacturing] Format the finalized decision record, extracted fields, and audit trace for 'Plant Predictive Maintenance Work Order' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-035",
+      "domain": "Supply Chain & Manufacturing",
+      "title": "ESG Scope-3 Supplier Emissions Rollup",
+      "monthly_volume": 77500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-035-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Supply Chain & Manufacturing] Extract structured key-value fields (supplier spend, emission factors, transport ton-km, reporting period) from the incoming enterprise dossier for 'ESG Scope-3 Supplier Emissions Rollup'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "supplier spend",
+            "emission factors",
+            "transport ton-km",
+            "reporting period"
+          ]
+        },
+        {
+          "step_id": "ENT-035-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Supply Chain & Manufacturing] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'ESG Scope-3 Supplier Emissions Rollup' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-035-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Supply Chain & Manufacturing] Perform step-by-step cross-referenced evaluation for 'ESG Scope-3 Supplier Emissions Rollup'. Address CSRD sustainability disclosure policy synthesis and data-gap remediation roadmap. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-035-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Supply Chain & Manufacturing] Format the finalized decision record, extracted fields, and audit trace for 'ESG Scope-3 Supplier Emissions Rollup' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-036",
+      "domain": "Tax & External Audit",
+      "title": "Multi-State Sales Tax Nexus Review",
+      "monthly_volume": 79000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-036-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Tax & External Audit] Extract structured key-value fields (state revenue totals, transaction counts, physical warehouse flags, filing dates) from the incoming enterprise dossier for 'Multi-State Sales Tax Nexus Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "state revenue totals",
+            "transaction counts",
+            "physical warehouse flags",
+            "filing dates"
+          ]
+        },
+        {
+          "step_id": "ENT-036-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Tax & External Audit] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Multi-State Sales Tax Nexus Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-036-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Tax & External Audit] Perform step-by-step cross-referenced evaluation for 'Multi-State Sales Tax Nexus Review'. Address multi-jurisdiction economic nexus policy synthesis and voluntary disclosure strategy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-037",
+      "domain": "Tax & External Audit",
+      "title": "R&D Tax Credit Qualifying Expense Audit",
+      "monthly_volume": 80500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-037-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Tax & External Audit] Extract structured key-value fields (project codes, engineering payroll hours, cloud compute invoices, contractor W-9s) from the incoming enterprise dossier for 'R&D Tax Credit Qualifying Expense Audit'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "project codes",
+            "engineering payroll hours",
+            "cloud compute invoices",
+            "contractor W-9s"
+          ]
+        },
+        {
+          "step_id": "ENT-037-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Tax & External Audit] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'R&D Tax Credit Qualifying Expense Audit' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-037-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Tax & External Audit] Perform step-by-step cross-referenced evaluation for 'R&D Tax Credit Qualifying Expense Audit'. Address IRC Section 41 qualification policy synthesis and audit-ready technical substantiation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-037-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Tax & External Audit] Format the finalized decision record, extracted fields, and audit trace for 'R&D Tax Credit Qualifying Expense Audit' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-038",
+      "domain": "Tax & External Audit",
+      "title": "Intercompany Transfer Pricing Check",
+      "monthly_volume": 82000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-038-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Tax & External Audit] Extract structured key-value fields (entity jurisdictions, intercompany service fees, markup percentages, FX rates) from the incoming enterprise dossier for 'Intercompany Transfer Pricing Check'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "entity jurisdictions",
+            "intercompany service fees",
+            "markup percentages",
+            "FX rates"
+          ]
+        },
+        {
+          "step_id": "ENT-038-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Tax & External Audit] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Intercompany Transfer Pricing Check' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-038-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Tax & External Audit] Perform step-by-step cross-referenced evaluation for 'Intercompany Transfer Pricing Check'. Address OECD arm's-length benchmark reasoning and tax treaty adjustment analysis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-038-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Tax & External Audit] Format the finalized decision record, extracted fields, and audit trace for 'Intercompany Transfer Pricing Check' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-039",
+      "domain": "Tax & External Audit",
+      "title": "Lease Accounting ASC 842 Extraction",
+      "monthly_volume": 83500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-039-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Tax & External Audit] Extract structured key-value fields (lease commencement, renewal options, escalation index, incremental borrowing rate) from the incoming enterprise dossier for 'Lease Accounting ASC 842 Extraction'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "lease commencement",
+            "renewal options",
+            "escalation index",
+            "incremental borrowing rate"
+          ]
+        },
+        {
+          "step_id": "ENT-039-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Tax & External Audit] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Lease Accounting ASC 842 Extraction' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-039-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Tax & External Audit] Perform step-by-step cross-referenced evaluation for 'Lease Accounting ASC 842 Extraction'. Address multi-step ROU asset and lease liability reconciliation with footnote disclosure policy. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-040",
+      "domain": "Tax & External Audit",
+      "title": "Fixed Asset Impairment Trigger Assessment",
+      "monthly_volume": 85000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-040-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Tax & External Audit] Extract structured key-value fields (CGU carrying value, discounted cash projections, discount rate, market comps) from the incoming enterprise dossier for 'Fixed Asset Impairment Trigger Assessment'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "CGU carrying value",
+            "discounted cash projections",
+            "discount rate",
+            "market comps"
+          ]
+        },
+        {
+          "step_id": "ENT-040-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Tax & External Audit] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Fixed Asset Impairment Trigger Assessment' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-040-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Tax & External Audit] Perform step-by-step cross-referenced evaluation for 'Fixed Asset Impairment Trigger Assessment'. Address multi-step valuation sensitivity analysis and external audit workpaper synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-040-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Tax & External Audit] Format the finalized decision record, extracted fields, and audit trace for 'Fixed Asset Impairment Trigger Assessment' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-041",
+      "domain": "HR & Workforce Operations",
+      "title": "Global Mobility Visa & Tax Equalization Intake",
+      "monthly_volume": 86500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-041-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[HR & Workforce Operations] Extract structured key-value fields (employee grade, home/host country, assignment duration, payroll split) from the incoming enterprise dossier for 'Global Mobility Visa & Tax Equalization Intake'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "employee grade",
+            "home/host country",
+            "assignment duration",
+            "payroll split"
+          ]
+        },
+        {
+          "step_id": "ENT-041-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[HR & Workforce Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Global Mobility Visa & Tax Equalization Intake' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-041-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[HR & Workforce Operations] Perform step-by-step cross-referenced evaluation for 'Global Mobility Visa & Tax Equalization Intake'. Address cross-border immigration & permanent establishment policy synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-041-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[HR & Workforce Operations] Format the finalized decision record, extracted fields, and audit trace for 'Global Mobility Visa & Tax Equalization Intake' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-042",
+      "domain": "HR & Workforce Operations",
+      "title": "Executive Compensation Benchmarking Brief",
+      "monthly_volume": 88000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-042-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[HR & Workforce Operations] Extract structured key-value fields (role level, peer cohort medians, equity vesting schedule, bonus targets) from the incoming enterprise dossier for 'Executive Compensation Benchmarking Brief'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "role level",
+            "peer cohort medians",
+            "equity vesting schedule",
+            "bonus targets"
+          ]
+        },
+        {
+          "step_id": "ENT-042-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[HR & Workforce Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Executive Compensation Benchmarking Brief' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-042-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[HR & Workforce Operations] Perform step-by-step cross-referenced evaluation for 'Executive Compensation Benchmarking Brief'. Address multi-step pay-for-performance trade-off analysis for compensation committee memo. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-043",
+      "domain": "HR & Workforce Operations",
+      "title": "Employee Relations Case Triage",
+      "monthly_volume": 89500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-043-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[HR & Workforce Operations] Extract structured key-value fields (case category, site location, policy clauses referenced, timeline dates) from the incoming enterprise dossier for 'Employee Relations Case Triage'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "case category",
+            "site location",
+            "policy clauses referenced",
+            "timeline dates"
+          ]
+        },
+        {
+          "step_id": "ENT-043-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[HR & Workforce Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Employee Relations Case Triage' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-043-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[HR & Workforce Operations] Perform step-by-step cross-referenced evaluation for 'Employee Relations Case Triage'. Address workplace governance policy synthesis and impartial investigation protocol. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-043-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[HR & Workforce Operations] Format the finalized decision record, extracted fields, and audit trace for 'Employee Relations Case Triage' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-044",
+      "domain": "HR & Workforce Operations",
+      "title": "Enterprise Skills Taxonomy Normalization",
+      "monthly_volume": 91000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-044-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[HR & Workforce Operations] Extract structured key-value fields (job family codes, certification names, tenure bands, proficiency ratings) from the incoming enterprise dossier for 'Enterprise Skills Taxonomy Normalization'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "job family codes",
+            "certification names",
+            "tenure bands",
+            "proficiency ratings"
+          ]
+        },
+        {
+          "step_id": "ENT-044-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[HR & Workforce Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Enterprise Skills Taxonomy Normalization' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-044-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[HR & Workforce Operations] Perform step-by-step cross-referenced evaluation for 'Enterprise Skills Taxonomy Normalization'. Address multi-step workforce reskilling gap analysis and internal mobility recommendation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-044-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[HR & Workforce Operations] Format the finalized decision record, extracted fields, and audit trace for 'Enterprise Skills Taxonomy Normalization' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-045",
+      "domain": "HR & Workforce Operations",
+      "title": "Benefits Open-Enrollment Exception Review",
+      "monthly_volume": 92500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-045-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[HR & Workforce Operations] Extract structured key-value fields (qualifying life event date, dependent records, plan code, payroll deduction) from the incoming enterprise dossier for 'Benefits Open-Enrollment Exception Review'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "qualifying life event date",
+            "dependent records",
+            "plan code",
+            "payroll deduction"
+          ]
+        },
+        {
+          "step_id": "ENT-045-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[HR & Workforce Operations] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Benefits Open-Enrollment Exception Review' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-045-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[HR & Workforce Operations] Perform step-by-step cross-referenced evaluation for 'Benefits Open-Enrollment Exception Review'. Address ERISA Section 125 plan compliance policy synthesis and exception determination. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-046",
+      "domain": "Enterprise Customer & IT Ops",
+      "title": "Enterprise Sev-1 Outage Postmortem Synthesis",
+      "monthly_volume": 94000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-046-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Customer & IT Ops] Extract structured key-value fields (incident timeline, affected microservices, error budget burn, customer tickets) from the incoming enterprise dossier for 'Enterprise Sev-1 Outage Postmortem Synthesis'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "incident timeline",
+            "affected microservices",
+            "error budget burn",
+            "customer tickets"
+          ]
+        },
+        {
+          "step_id": "ENT-046-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Customer & IT Ops] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Enterprise Sev-1 Outage Postmortem Synthesis' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-046-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Customer & IT Ops] Perform step-by-step cross-referenced evaluation for 'Enterprise Sev-1 Outage Postmortem Synthesis'. Address multi-step systemic root cause reasoning and architectural reliability remediation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-046-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Customer & IT Ops] Format the finalized decision record, extracted fields, and audit trace for 'Enterprise Sev-1 Outage Postmortem Synthesis' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-047",
+      "domain": "Enterprise Customer & IT Ops",
+      "title": "B2B Strategic Account Churn Risk Escalation",
+      "monthly_volume": 95500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-047-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Customer & IT Ops] Extract structured key-value fields (ARR, NPS trend, open P1 defects, executive sponsor changes, renewal date) from the incoming enterprise dossier for 'B2B Strategic Account Churn Risk Escalation'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "ARR",
+            "NPS trend",
+            "open P1 defects",
+            "executive sponsor changes"
+          ]
+        },
+        {
+          "step_id": "ENT-047-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Customer & IT Ops] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'B2B Strategic Account Churn Risk Escalation' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-047-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Customer & IT Ops] Perform step-by-step cross-referenced evaluation for 'B2B Strategic Account Churn Risk Escalation'. Address multi-step retention trade-off analysis and executive save-plan synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-047-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Customer & IT Ops] Format the finalized decision record, extracted fields, and audit trace for 'B2B Strategic Account Churn Risk Escalation' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-048",
+      "domain": "Enterprise Customer & IT Ops",
+      "title": "Cloud FinOps Reserved Instance Right-Sizing",
+      "monthly_volume": 97000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-048-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Customer & IT Ops] Extract structured key-value fields (EC2/ECS utilization metrics, idle GPU hours, Savings Plan coverage, tags) from the incoming enterprise dossier for 'Cloud FinOps Reserved Instance Right-Sizing'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "EC2/ECS utilization metrics",
+            "idle GPU hours",
+            "Savings Plan coverage",
+            "tags"
+          ]
+        },
+        {
+          "step_id": "ENT-048-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Customer & IT Ops] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Cloud FinOps Reserved Instance Right-Sizing' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-048-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Customer & IT Ops] Perform step-by-step cross-referenced evaluation for 'Cloud FinOps Reserved Instance Right-Sizing'. Address multi-step commitment portfolio optimization and workload migration recommendation. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-049",
+      "domain": "Enterprise Customer & IT Ops",
+      "title": "ITSM Change Advisory Board Risk Scoring",
+      "monthly_volume": 98500,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-049-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Customer & IT Ops] Extract structured key-value fields (change window, rollback plan, blast radius services, test coverage metrics) from the incoming enterprise dossier for 'ITSM Change Advisory Board Risk Scoring'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "change window",
+            "rollback plan",
+            "blast radius services",
+            "test coverage metrics"
+          ]
+        },
+        {
+          "step_id": "ENT-049-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Customer & IT Ops] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'ITSM Change Advisory Board Risk Scoring' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-049-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "multi_step_reasoning",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Customer & IT Ops] Perform step-by-step cross-referenced evaluation for 'ITSM Change Advisory Board Risk Scoring'. Address multi-step production dependency risk analysis and CAB approval condition synthesis. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-049-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Customer & IT Ops] Format the finalized decision record, extracted fields, and audit trace for 'ITSM Change Advisory Board Risk Scoring' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "ENT-050",
+      "domain": "Enterprise Customer & IT Ops",
+      "title": "Contact Center Quality & Script Compliance",
+      "monthly_volume": 100000,
+      "budget_usd": 0.03,
+      "steps": [
+        {
+          "step_id": "ENT-050-s1",
+          "name": "Structured Entity Extraction",
+          "category_hint": "extraction",
+          "expected_output_tokens": 210,
+          "prompt": "[Enterprise Customer & IT Ops] Extract structured key-value fields (call transcript metadata, disclosure timestamps, disposition code, handle time) from the incoming enterprise dossier for 'Contact Center Quality & Script Compliance'. Return clean field mappings.",
+          "ground_truth_keywords": [
+            "call transcript metadata",
+            "disclosure timestamps",
+            "disposition code",
+            "handle time"
+          ]
+        },
+        {
+          "step_id": "ENT-050-s2",
+          "name": "Intent & Priority Triage",
+          "category_hint": "intent_triage",
+          "expected_output_tokens": 160,
+          "prompt": "[Enterprise Customer & IT Ops] Classify business intent, SLA severity tier (P1-P4), and owning operational queue for workflow 'Contact Center Quality & Script Compliance' based on extracted metadata.",
+          "ground_truth_keywords": [
+            "intent",
+            "severity",
+            "queue",
+            "sla"
+          ]
+        },
+        {
+          "step_id": "ENT-050-s3",
+          "name": "Core Reasoning & Policy Synthesis",
+          "category_hint": "policy_synthesis",
+          "expected_output_tokens": 460,
+          "prompt": "[Enterprise Customer & IT Ops] Perform step-by-step cross-referenced evaluation for 'Contact Center Quality & Script Compliance'. Address regulatory call-recording disclosure compliance synthesis and coaching action plan. Justify control trade-offs, identify exceptions, and produce an auditable board-level mitigation recommendation.",
+          "ground_truth_keywords": [
+            "controls",
+            "mitigation",
+            "compliance",
+            "recommendation"
+          ]
+        },
+        {
+          "step_id": "ENT-050-s4",
+          "name": "Audit Schema JSON Formatting",
+          "category_hint": "formatting",
+          "expected_output_tokens": 190,
+          "prompt": "[Enterprise Customer & IT Ops] Format the finalized decision record, extracted fields, and audit trace for 'Contact Center Quality & Script Compliance' into normalized JSON schema v2.1.",
+          "ground_truth_keywords": [
+            "schema",
+            "json",
+            "normalized",
+            "audit_trail"
+          ]
+        }
+      ]
+    }
+  ]
+}
