@@ -1,5 +1,9 @@
 # Architecture — Multi-Provider FinOps Model Router & Enterprise Agent Intake Sandbox
 
+![Architecture Diagram](docs/architecture.svg)
+
+> [Open editable Excalidraw file](docs/architecture.excalidraw) · [Live Interactive Demo](https://ritwikareddykancharla.github.io/finops-model-router/)
+
 ## 1. Business Context Diagram
 
 The FinOps Model Router acts as a unified enterprise AI control plane between business-unit agent workflows and multi-cloud foundation model providers (**AWS Bedrock**, **Google Vertex AI**, and **OpenAI / vLLM**). It prevents runaway LLM spend, enforces per-workflow USD/token budgets, eliminates single-vendor 429 throttling outages, and provides auditable feasibility telemetry prior to production approval.

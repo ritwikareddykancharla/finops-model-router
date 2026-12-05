@@ -1,6 +1,14 @@
 # Multi-Provider FinOps Model Router & Enterprise Agent Intake Sandbox
 
+**[🚀 Live Interactive Demo](https://ritwikareddykancharla.github.io/finops-model-router/)** · **[📐 Open Editable Excalidraw File](docs/architecture.excalidraw)** · **[🏗️ Detailed Architecture](ARCHITECTURE.md)**
+
 A production-shaped multi-cloud LLM FinOps control plane and enterprise agent feasibility workbench built for **AWS Bedrock**, **Google Vertex AI**, and **OpenAI / vLLM** (with a calibrated deterministic offline simulation engine for zero-credential local execution and CI regression gating).
+
+## System Architecture
+
+![Architecture Diagram](docs/architecture.svg)
+
+> [Open editable Excalidraw file](docs/architecture.excalidraw) · Explore the **[Live Interactive Demo](https://ritwikareddykancharla.github.io/finops-model-router/)** (Pareto Frontier chart, live 4-step Complexity Classifier & Budget Guardrails, simulated 429 Bedrock → Vertex failover, and OpenTelemetry Trace Waterfall).
 
 ## Measured 50-Task Enterprise Feasibility Benchmark
 

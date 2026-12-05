@@ -84,7 +84,9 @@ export default function App() {
         </div>
         <div className="status-pills">
           <span className={`pill ${apiConnected ? "pill-emerald" : "pill-amber"}`}>
-            {apiConnected ? "Live FastAPI Connected" : "Offline Benchmark Preview Mode"}
+            {apiConnected
+              ? "Live FastAPI Connected"
+              : "Live Interactive Demo Mode — Connect local FastAPI for live API keys"}
           </span>
           <span className="pill pill-sky">50-Task Feasibility Suite</span>
         </div>
